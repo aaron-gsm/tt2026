@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Semester 1 Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            max-width: 2016px;
+            margin: 0 auto;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        @page {
+            size: A3 landscape;
+            margin: 1cm;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 5px 0;
+            font-size: 28px;
+        }
+        .header h2 {
+            margin: 5px 0;
+            font-size: 36px;
+            font-weight: normal;
+        }
+        .school-name {
+            text-align: left;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 14px;
+            text-align: center;
+            font-size: 18px;
+            vertical-align: top;
+        }
+        th {
+            background-color: #d3d3d3;
+            font-weight: bold;
+        }
+        .time-col {
+            background-color: #e8e8e8;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+        .subject {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 3px;
+            font-size: 19px;
+        }
+        .details {
+            font-size: 15px;
+            color: #555;
+        }
+        .footer {
+            text-align: right;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        /* Subject color coding */
+        .subject-el { background-color: #FFE5B4; }
+        .subject-ma { background-color: #B4D7FF; }
+        .subject-science { background-color: #C8E6C9; }
+        .subject-mt, .subject-hmt { background-color: #FFD0D0; }
+        .subject-geog { background-color: #D4A373; }
+        .subject-his { background-color: #DEB887; }
+        .subject-lit { background-color: #E6D5E6; }
+        .subject-pe { background-color: #FFE4E1; }
+        .subject-mu { background-color: #E0BBE4; }
+        .subject-art { background-color: #FFDAB9; }
+        .subject-dt { background-color: #F0E68C; }
+        .subject-fce { background-color: #FFFACD; }
+        .subject-drama { background-color: #DDA0DD; }
+        .subject-lunch { background-color: #F5F5DC; }
+        .subject-munch { background-color: #F5F5DC; }
+        .subject-reading { background-color: #FFF8DC; }
+        .subject-legacy { background-color: #E8E8E8; }
+        .subject-consult { background-color: #F0F0F0; }
+        .subject-skills { background-color: #F0F0F0; }
+        .subject-tkglow { background-color: #B0E0E6; }
+        .subject-tkgs { background-color: #B0E0E6; }
+        .subject-hbl { background-color: #E8E8E8; }
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="school-name">Tanjong Katong Girls' School, Singapore</div>
+        <div class="header">
+            <h1>2026 SEMESTER 1 TIMETABLE</h1>
+            <h2>1 Humility</h2>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 80px;">Time</th>
+                    <th>Mon (odd)</th>
+                    <th>Tue (odd)</th>
+                    <th>Wed (odd)</th>
+                    <th>Thu (odd)</th>
+                    <th>Fri (odd)</th>
+                    <th>Mon (even)</th>
+                    <th>Tue (even)</th>
+                    <th>Wed (even)</th>
+                    <th>Thu (even)</th>
+                    <th>Fri (even)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="time-col">7:30 - 7:55</td>
+                    <td class="subject-reading">EL Reading</td>
+                    <td class="subject-reading">EL Reading</td>
+                    <td class="subject-reading">MT Reading</td>
+                    <td class="subject-reading">MT Reading</td>
+                    <td></td>
+                    <td class="subject-reading">EL Reading</td>
+                    <td class="subject-reading">EL Reading</td>
+                    <td class="subject-reading">MT Reading</td>
+                    <td class="subject-reading">MT Reading</td>
+                    <td class="subject-tkglow">TK Glow</td>
+                </tr>
+                <tr>
+                    <td class="time-col">7:55 - 8:20</td>
+                    <td class="subject-el"><span class="subject">EL</span></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-pe"><span class="subject">PE</span></td>
+                    <td></td>
+                    <td class="subject-legacy">(F) Legacy</td>
+                    <td class="subject-geog"><span class="subject">GEOG</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                    <td class="subject-mu"><span class="subject">MU</span><div class="details">Camp Left 1</div></td>
+                    <td class="subject-el"><span class="subject">EL</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">HH / BJ / TC3 / TH4 / STEM 1</div></td>
+                    <td class="subject-tkglow">TK Glow</td>
+                </tr>
+                <tr>
+                    <td class="time-col">8:20 - 8:45</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td class="subject-dt"><span class="subject">D&T</span></td>
+                    <td class="subject-fce"><span class="subject">FCE</span></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">8:45 - 9:10</td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">HH / BJ / TC3 / TH4 / STEM 1</div></td>
+                    <td class="subject-el"><span class="subject">EL</span></td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH/BJ/TC3/TH4/ Learning Hub 2</div><span class="subject">HMT</span><div class="details">HH / BJ / Design Thinking Rm / TC3 / TH4 / Special 2</div></td>
+                    <td class="subject-hmt"><span class="subject">HMT</span></td>
+                    <td></td>
+                    <td class="subject-consult">Virtual Consult<div class="details">S1 D&T 2 / Humanities, S1 and S4 (Sundays)</div></td>
+                    <td class="subject-his"><span class="subject">HIS</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                    <td class="subject-lit"><span class="subject">LIT</span><div class="details">HH / BJ / TC3 / TH4 / Special 4</div></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Magte Rm</div></td>
+                    <td class="subject-el"><span class="subject">EL</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-art"><span class="subject">Art</span><div class="details">Art Rm 1</div></td>
+                </tr>
+                <tr>
+                    <td class="time-col">9:10 - 9:35</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td class="subject-dt"><span class="subject">D&T Room 1</span><div class="details">D&T Room 1 / TH4</div></td>
+                    <td class="subject-fce"><span class="subject">Kitchen 2</span></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">9:35 - 9:55</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td></td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                    <td class="subject-munch">MUNCH</td>
+                </tr>
+                <tr>
+                    <td class="time-col">9:55 - 10:20</td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Magte Rm</div></td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH/BJ/TC3/TH4/ Learning Hub 2</div><span class="subject">HMT</span><div class="details">HH / BJ / Design Thinking Rm / TC3 / TH4 / Special 2</div></td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">HH / BJ / TC3 / TH4 / STEM 1</div></td>
+                    <td class="subject-lit"><span class="subject">LIT</span><div class="details">HH / BJ / TC3 / TH4 / Special 2</div></td>
+                    <td></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Magte Rm</div></td>
+                    <td class="subject-pe"><span class="subject">PE</span><div class="details">Camp Left 1</div></td>
+                    <td class="subject-mu"><span class="subject">MU</span><div class="details">Camp Left 1</div></td>
+                    <td class="subject-pe"><span class="subject">PE</span></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                </tr>
+                <tr>
+                    <td class="time-col">10:20 - 10:45</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td class="subject-hbl">S1 HBL</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">10:45 - 11:10</td>
+                    <td class="subject-his"><span class="subject">HIS</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                    <td class="subject-dt"><span class="subject">D&T</span><div class="details">D&T Room 1 / TH4</div></td>
+                    <td class="subject-fce"><span class="subject">FCE</span><div class="details">Kitchen 2</div></td>
+                    <td class="subject-art"><span class="subject">Art</span><div class="details">Art Rm 1</div></td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">Phy 3 / Phy 6 / Bio 1 / Bio 11 / Chem 2 / Chem 7</div></td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH / BJ / Learning Hub 2</div><span class="subject">HMT</span><div class="details">HH / BJ / TC3 / TH4</div></td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">HH / BJ / TC3 / TH4 / STEM 1</div></td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH/BJ/TC3/TH4/ Learning Hub 2</div><span class="subject">HMT</span><div class="details">HH / BJ / TC3 / TH4</div></td>
+                    <td class="subject-art"><span class="subject">Art</span><div class="details">Art Rm 1</div></td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">Phy 3 / Phy 6 / Bio 1 / Bio 11 / Chem 2 / Chem 7</div></td>
+                </tr>
+                <tr>
+                    <td class="time-col">11:10 - 11:35</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">11:35 - 11:55</td>
+                    <td class="subject-lunch">LS Lunch</td>
+                    <td class="subject-lunch">LS Lunch / US Legacy</td>
+                    <td class="subject-lunch">LS Lunch / US Consult</td>
+                    <td class="subject-lunch">LS Lunch / US Consult</td>
+                    <td class="subject-consult">MT+HMT: Science, History, Literature, FCE/D&T/HEP</td>
+                    <td class="subject-lunch">LS Lunch</td>
+                    <td class="subject-lunch">LS Lunch / US Legacy</td>
+                    <td class="subject-lunch">LS Lunch / US Consult</td>
+                    <td class="subject-lunch">LS Lunch / US Consult</td>
+                    <td class="subject-lunch">LS Lunch / US Legacy</td>
+                </tr>
+                <tr>
+                    <td class="time-col">11:55 - 12:20</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">12:20 - 12:40</td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH / BJ / TC3 / TH4 / Special 3</div><span class="subject">HMT</span><div class="details">HH / BJ / Design Thinking Rm / TC3 / TH4 / Special 2</div></td>
+                    <td class="subject-lunch">US Lunch / LS Legacy</td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Magte Rm</div></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td></td>
+                    <td class="subject-lit"><span class="subject">LIT</span><div class="details">HH / BJ / TC3 / TH4 / Special 2</div></td>
+                    <td class="subject-lunch">US Lunch / LS Legacy</td>
+                    <td class="subject-science"><span class="subject">SCIENCE</span><div class="details">HH / BJ / TC3 / TH4 / STEM 1</div></td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">HH / BJ / TC3 / TH4 / Special 3</div><span class="subject">HMT</span><div class="details">HH / BJ / Design Thinking Rm / TC3 / TH4 / Special 2</div></td>
+                    <td class="subject-lunch">US Lunch / LS Legacy</td>
+                </tr>
+                <tr>
+                    <td class="time-col">12:40 - 13:05</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">13:05 - 13:30</td>
+                    <td class="subject-pe"><span class="subject">PE</span></td>
+                    <td class="subject-mu"><span class="subject">MU</span><div class="details">Camp Left 1</div></td>
+                    <td class="subject-el"><span class="subject">EL</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-geog"><span class="subject">GEOG</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                    <td class="subject-hbl">S1 HBL</td>
+                    <td class="subject-el"><span class="subject">EL</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-ma"><span class="subject">MA</span><div class="details">HH / BJ / TC3 / TH4 / Learning Hub 2</div></td>
+                    <td class="subject-pe"><span class="subject">PE</span></td>
+                    <td></td>
+                    <td class="subject-geog"><span class="subject">GEOG</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                </tr>
+                <tr>
+                    <td class="time-col">13:30 - 13:55</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td class="subject-tkgs">TKGS+</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">13:55 - 14:20</td>
+                    <td class="subject-skills">(M) LS Skills Clinics / Consults</td>
+                    <td class="subject-drama"><span class="subject">Drama</span><div class="details">EL S 1-4 Discussion</div></td>
+                    <td class="subject-skills">(W) LS Skills Clinics / Consults</td>
+                    <td class="subject-his"><span class="subject">HIS</span><div class="details">TC3 / TH4 / Humanities Rm 1</div></td>
+                    <td class="subject-consult">MT+HMT: Science, History, Literature, FCE/D&T/HEP</td>
+                    <td class="subject-skills">(M) LS Skills Clinics / Consults</td>
+                    <td class="subject-drama"><span class="subject">Drama</span><div class="details">EL S 1-4 Discussion</div></td>
+                    <td class="subject-skills">(W) LS Skills Clinics / Consults</td>
+                    <td class="subject-mt"><span class="subject">MT</span><div class="details">TES 1 / BJ / TC3 / TH4</div><span class="subject">HMT</span><div class="details">TES 1 / BJ / TC3 / TH4</div></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">14:20 - 14:45</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">14:45 - 15:10</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">15:10 - 15:30</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="footer">
+            Timetable generated: 5/1/2026<br>
+            aSc Timetables Online
+        </div>
+    </div>
+</body>
+</html>
